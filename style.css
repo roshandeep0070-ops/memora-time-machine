@@ -1,0 +1,1495 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #F5EEDF;
+    color: #242923;
+}
+
+h1, h2, .logo {
+    font-family: "Playfair Display", serif;
+}
+
+/* Navigation */
+
+.navbar {
+    background: #17382E;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #F5EEDF;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: #F5EEDF;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #C5A46D;
+}
+
+/* Hero section */
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+    color: #F5EEDF;
+
+    background:
+        linear-gradient(rgba(12, 28, 23, 0.5),
+                        rgba(12, 28, 23, 0.6)),
+        url("images/hero2.jpg") center / cover;
+}
+
+.hero-content {
+    animation: fadeUp 1.2s ease-out;
+}
+
+.eyebrow {
+    color: #C5A46D;
+    font-size: 14px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: clamp(60px, 12vw, 140px);
+    letter-spacing: 8px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin: 16px 0 28px;
+}
+
+.explore-btn {
+    display: inline-block;
+    background: #C5A46D;
+    color: #17382E;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.explore-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 22px rgba(197, 164, 109, 0.6);
+}
+
+/* Destinations */
+
+.destinations {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.destinations h2 {
+    color: #17382E;
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+/* Entrance animation */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .hero-content {
+        animation: none;
+    }
+}
+/* Destination cards */
+
+.destinations {
+    background: #F5EEDF;
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.destinations .eyebrow {
+    color: #806333;
+}
+
+.destinations h2 {
+    color: #17382E;
+    font-size: clamp(36px, 5vw, 56px);
+    margin: 10px 0;
+}
+
+.section-intro {
+    color: #484D46;
+    margin-bottom: 36px;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.destination-card {
+    position: relative;
+    display: block;
+    height: 320px;
+    overflow: hidden;
+    border-radius: 14px;
+    text-decoration: none;
+    color: #F5EEDF;
+    box-shadow: 0 6px 18px rgba(23, 56, 46, 0.15);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.destination-card:hover img {
+    transform: scale(1.08);
+}
+
+.card-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 45px 16px 20px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+}
+
+.card-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+}
+
+.card-info p {
+    color: #E5C991;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .destination-card img {
+        transition: none;
+    }
+}
+.morocco-hero {
+    background:
+        linear-gradient(rgba(12, 28, 23, 0.4),
+                        rgba(12, 28, 23, 0.6)),
+        url("images/morocco.jpg") center / cover;
+}
+/* Historical Era Cards */
+
+.era-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.era-card {
+    background: #17382E;
+    color: #F5EEDF;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.era-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.era-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.era-info {
+    padding: 25px;
+}
+
+.era-info span {
+    color: #C5A46D;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.era-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+    margin: 10px 0;
+}
+
+.era-info p {
+    color: #E5C991;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .era-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Medieval Morocco page */
+
+.medieval-hero {
+    background:
+        linear-gradient(rgba(12, 28, 23, 0.4),
+                        rgba(12, 28, 23, 0.6)),
+        url("images/medieval-morocco.jpg") center / cover;
+}
+.era-card {
+    display: block;
+    text-decoration: none;
+    color: #F5EEDF;
+}
+/* Cultural Discovery Section */
+
+.discover-section {
+    background: #F5EEDF;
+    padding: 85px 7%;
+    text-align: center;
+}
+
+.discover-section h2 {
+    color: #17382E;
+    font-size: clamp(35px, 5vw, 52px);
+    margin: 12px 0;
+}
+
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.culture-card {
+    background: #17382E;
+    color: #F5EEDF;
+    text-align: left;
+    padding: 35px;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.culture-card:hover {
+    transform: translateY(-7px);
+}
+
+.culture-card span {
+    color: #C5A46D;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.culture-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+    margin: 15px 0 10px;
+}
+
+.culture-card p {
+    color: #E4DDCF;
+    line-height: 1.8;
+}
+
+@media (max-width: 650px) {
+    .culture-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Architecture Hero */
+
+.architecture-hero {
+    background:
+        linear-gradient(rgba(12, 28, 23, 0.4),
+                        rgba(12, 28, 23, 0.6)),
+        url("images/medieval-morocco.jpg") center / cover;
+}
+
+
+/* Monuments Section */
+
+.monuments-section {
+    background: #F5EEDF;
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.monuments-section h2,
+.return-section h2 {
+    font-family: "Playfair Display", serif;
+    color: #17382E;
+    font-size: clamp(35px, 5vw, 52px);
+    margin: 12px 0;
+}
+
+
+/* Monument Cards */
+
+.monuments-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.monument-card {
+    background: #17382E;
+    color: #F5EEDF;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.monument-card:hover {
+    transform: translateY(-8px);
+}
+
+.monument-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.monument-info {
+    padding: 24px;
+}
+
+.monument-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.monument-info p {
+    color: #E5C991;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+
+/* Return Section */
+
+.return-section {
+    background: #E9DFC9;
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.return-section > p:not(.eyebrow) {
+    margin: 15px 0 28px;
+    color: #484D46;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 800px) {
+
+    .monuments-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .monuments-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* Art and Crafts page */
+
+.crafts-hero {
+    background:
+        linear-gradient(rgba(12, 28, 23, 0.4),
+                        rgba(12, 28, 23, 0.6)),
+        url("images/medieval-morocco.jpg") center / cover;
+}
+.culture-card {
+    display: block;
+    text-decoration: none;
+    color: #F5EEDF;
+}
+/* Art and Crafts Gallery */
+
+.craft-gallery {
+    margin-top: 75px;
+}
+
+.craft-gallery h2 {
+    font-family: "Playfair Display", serif;
+    color: #17382E;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.craft-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.craft-card {
+    background: #17382E;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.craft-card:hover {
+    transform: translateY(-7px);
+}
+
+.craft-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.craft-info {
+    padding: 22px;
+    color: #F5EEDF;
+}
+
+.craft-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    margin-bottom: 9px;
+}
+
+.craft-info p {
+    color: #E5C991;
+    line-height: 1.7;
+}
+
+@media (max-width: 750px) {
+    .craft-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ==================================
+   CLOTHING & TRADITIONS PAGE
+================================== */
+
+
+/* Hero */
+
+.clothing-hero {
+    background:
+        linear-gradient(rgba(12, 28, 23, 0.4),
+                        rgba(12, 28, 23, 0.6)),
+        url("images/medieval-morocco.jpg") center / cover;
+}
+
+
+/* Gallery */
+
+.clothing-gallery {
+    margin-top: 85px;
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.clothing-gallery h2 {
+    font-family: "Playfair Display", serif;
+    color: #17382E;
+    font-size: clamp(32px, 5vw, 42px);
+    margin: 12px 0;
+}
+
+
+/* Grid */
+
+.clothing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+
+/* Cards */
+
+.clothing-card {
+    background: #17382E;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.clothing-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Images */
+
+.clothing-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Information */
+
+.clothing-info {
+    padding: 24px;
+    color: #F5EEDF;
+}
+
+.clothing-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.clothing-info p {
+    color: #E5C991;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+    .clothing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .clothing-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ==================================
+   FOOD & EVERYDAY LIFE PAGE
+================================== */
+
+
+/* Hero */
+
+.food-hero {
+    background:
+        linear-gradient(rgba(12, 28, 23, 0.4),
+                        rgba(12, 28, 23, 0.6)),
+        url("images/medieval-morocco.jpg") center / cover;
+}
+
+
+/* Gallery */
+
+.food-gallery {
+    margin-top: 85px;
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.food-gallery h2 {
+    font-family: "Playfair Display", serif;
+    color: #17382E;
+    font-size: clamp(32px, 5vw, 42px);
+    margin: 12px 0;
+}
+
+
+/* Grid */
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+
+/* Cards */
+
+.food-card {
+    background: #17382E;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Images */
+
+.food-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Information */
+
+.food-info {
+    padding: 24px;
+    color: #F5EEDF;
+}
+
+.food-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.food-info p {
+    color: #E5C991;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+    .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* ==================================
+   MEMORA FOOTER
+================================== */
+
+.memora-footer {
+    background: #17382E;
+    color: #F5EEDF;
+    padding: 65px 8% 20px;
+}
+
+
+/* Footer Layout */
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.3fr;
+    gap: 55px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* Brand */
+
+.footer-about h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    letter-spacing: 4px;
+    color: #C5A46D;
+    margin-bottom: 15px;
+}
+
+.footer-about p {
+    color: #D8D2C3;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 340px;
+}
+
+.footer-about .footer-tagline {
+    color: #C5A46D;
+    margin-bottom: 12px;
+}
+
+
+/* Footer Links */
+
+.footer-links h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    color: #C5A46D;
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    display: block;
+    text-decoration: none;
+    color: #E8E2D5;
+    font-size: 14px;
+    margin-bottom: 13px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #C5A46D;
+    padding-left: 5px;
+}
+
+
+/* Bottom Bar */
+
+.footer-bottom {
+    border-top: 1px solid rgba(245, 238, 223, 0.2);
+    margin-top: 50px;
+    padding-top: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    color: #C8C1B3;
+}
+
+
+/* Responsive */
+
+@media (max-width: 750px) {
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-about {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-about {
+        grid-column: auto;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+}
+
+/* ==================================
+   TREASURES OF TRADITION
+================================== */
+
+.treasures-section {
+    background: #17382E;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.treasures-section h2 {
+    font-family: "Playfair Display", serif;
+    color: #F5EEDF;
+    font-size: clamp(32px, 5vw, 46px);
+    margin: 15px 0;
+}
+
+.treasures-section .section-intro {
+    color: #D8D2C3;
+}
+
+
+/* Grid */
+
+.treasures-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    margin-top: 55px;
+}
+
+
+/* Cards */
+
+.treasure-card {
+    background: #F5EEDF;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.treasure-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Images */
+
+.treasure-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Text */
+
+.treasure-info {
+    padding: 25px;
+}
+
+.treasure-info span {
+    color: #9B7845;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.treasure-info h3 {
+    font-family: "Playfair Display", serif;
+    color: #17382E;
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.treasure-info p {
+    color: #55584F;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* Responsive */
+
+@media (max-width: 700px) {
+
+    .treasures-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* ==================================
+   STORIES WOVEN THROUGH TIME
+================================== */
+
+.stories-section {
+    background: #F5EEDF;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.stories-section h2 {
+    font-family: "Playfair Display", serif;
+    color: #17382E;
+    font-size: clamp(32px, 5vw, 46px);
+    margin: 15px 0;
+}
+
+
+/* Stories Container */
+
+.stories-container {
+    max-width: 1200px;
+    margin: 55px auto 0;
+    text-align: left;
+}
+
+
+/* Featured Story */
+
+.featured-story {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    background: #17382E;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 35px;
+}
+
+.featured-story img {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+}
+
+.featured-story-info {
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.featured-story-info span,
+.story-info span {
+    color: #C5A46D;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.featured-story-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    color: #F5EEDF;
+    margin: 18px 0;
+}
+
+.featured-story-info p {
+    color: #D8D2C3;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.featured-story-info a {
+    color: #C5A46D;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 25px;
+}
+
+
+/* Smaller Story Cards */
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.story-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.story-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.story-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.story-info {
+    padding: 23px;
+}
+
+.story-info h3 {
+    font-family: "Playfair Display", serif;
+    color: #17382E;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.story-info p {
+    color: #55584F;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* Responsive */
+
+@media (max-width: 850px) {
+
+    .featured-story {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-story img {
+        height: 280px;
+    }
+
+    .story-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .story-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-story-info {
+        padding: 28px;
+    }
+
+}
+/* ==================================
+   BEYOND WORDS, BEYOND BORDERS
+================================== */
+
+.borders-section {
+    background: #EAE2D2;
+    padding: 110px 8%;
+}
+
+.borders-container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+
+/* Text Content */
+
+.borders-content h2 {
+    font-family: "Playfair Display", serif;
+    color: #17382E;
+    font-size: clamp(36px, 5vw, 52px);
+    line-height: 1.2;
+    margin: 18px 0 25px;
+}
+
+.borders-content p:not(.eyebrow) {
+    color: #55584F;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.borders-content .explore-btn {
+    display: inline-block;
+    margin-top: 15px;
+}
+
+
+/* Image Collage */
+
+.borders-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    align-items: center;
+}
+
+.borders-images img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.border-image-one {
+    height: 270px;
+}
+
+.border-image-two {
+    height: 200px;
+}
+
+.border-image-three {
+    height: 200px;
+    grid-column: 1 / -1;
+}
+
+
+/* Responsive */
+
+@media (max-width: 750px) {
+
+    .borders-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .borders-images {
+        max-width: 550px;
+    }
+
+}
+/* ==================================
+   HOMEPAGE FOOTER
+================================== */
+
+.homepage-footer {
+    background: #17382E;
+    color: #F5EEDF;
+    padding: 70px 8% 22px;
+}
+
+
+/* Footer Layout */
+
+.homepage-footer-container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 60px;
+}
+
+
+/* Brand */
+
+.homepage-footer-brand h2 {
+    font-family: "Playfair Display", serif;
+    color: #C5A46D;
+    font-size: 35px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.homepage-footer-brand p {
+    color: #D8D2C3;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 350px;
+}
+
+.homepage-footer-brand .footer-motto {
+    color: #C5A46D;
+    margin-bottom: 12px;
+}
+
+
+/* Links */
+
+.homepage-footer-links h3 {
+    font-family: "Playfair Display", serif;
+    color: #C5A46D;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.homepage-footer-links a {
+    display: block;
+    text-decoration: none;
+    color: #E8E2D5;
+    font-size: 13px;
+    margin-bottom: 14px;
+    transition: color 0.3s ease;
+}
+
+.homepage-footer-links a:hover {
+    color: #C5A46D;
+    padding-left: 5px;
+}
+
+
+/* Bottom Bar */
+
+.homepage-footer-bottom {
+    max-width: 1200px;
+    margin: 50px auto 0;
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(245, 238, 223, 0.2);
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.homepage-footer-bottom p {
+    color: #C8C1B3;
+    font-size: 12px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 750px) {
+
+    .homepage-footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .homepage-footer-brand {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .homepage-footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .homepage-footer-brand {
+        grid-column: auto;
+    }
+
+    .homepage-footer-bottom {
+        flex-direction: column;
+    }
+
+}
+
+/* INDIA MAIN PAGE */
+
+.india-hero {
+    background:
+        linear-gradient(rgba(20, 35, 27, 0.45),
+                        rgba(20, 35, 27, 0.55)),
+        url("images/india.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* MEDIEVAL INDIA HERO */
+
+.medieval-india-hero {
+    background:
+        linear-gradient(rgba(20, 35, 27, 0.45),
+                        rgba(20, 35, 27, 0.60)),
+        url("images/medieval-india.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* MEDIEVAL INDIA ARCHITECTURE */
+
+.india-architecture-hero {
+    background:
+        linear-gradient(rgba(20, 35, 27, 0.45),
+                        rgba(20, 35, 27, 0.60)),
+        url("images/medieval-india.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* MEDIEVAL INDIA ART & CRAFTS */
+
+.india-crafts-hero {
+    background:
+        linear-gradient(rgba(20, 35, 27, 0.45),
+                        rgba(20, 35, 27, 0.60)),
+        url("images/indian-miniature.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* MEDIEVAL INDIA CLOTHING */
+
+.india-clothing-hero {
+    background:
+        linear-gradient(rgba(20, 35, 27, 0.45),
+                        rgba(20, 35, 27, 0.60)),
+        url("images/indian-garments.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+/* MEDIEVAL INDIA FOOD */
+
+.india-food-hero {
+    background:
+        linear-gradient(rgba(20, 35, 27, 0.45),
+                        rgba(20, 35, 27, 0.60)),
+        url("images/indian-food.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* ANCIENT INDIA HERO */
+
+.ancient-india-hero {
+    background:
+        linear-gradient(
+            rgba(20, 35, 27, 0.45),
+            rgba(20, 35, 27, 0.60)
+        ),
+        url("images/ancient-india.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+/* ANCIENT INDIA ARCHITECTURE */
+
+.ancient-india-architecture-hero {
+    background:
+        linear-gradient(
+            rgba(20, 35, 27, 0.45),
+            rgba(20, 35, 27, 0.60)
+        ),
+        url("images/ancient-india.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+/* ANCIENT INDIA ART & CRAFTS */
+
+.ancient-india-crafts-hero {
+    background:
+        linear-gradient(
+            rgba(20, 35, 27, 0.45),
+            rgba(20, 35, 27, 0.60)
+        ),
+        url("images/ancient-indian-sculpture.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+/* ANCIENT INDIA - CLOTHING HERO */
+
+.ancient-india-clothing-hero {
+    background:
+        linear-gradient(
+            rgba(20, 35, 27, 0.45),
+            rgba(20, 35, 27, 0.60)
+        ),
+        url("images/ancient-indian-clothing.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+/* ==================================
+   DISCOVERY TOPIC CARDS
+================================== */
+
+.architecture-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.architecture-item {
+    background: #17382E;
+    color: #F5EEDF;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.architecture-item:hover {
+    transform: translateY(-7px);
+}
+
+.architecture-item h3 {
+    font-family: "Playfair Display", serif;
+    color: #C5A46D;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.architecture-item p {
+    color: #E4DDCF;
+    line-height: 1.8;
+}
+
+/* Responsive */
+
+@media (max-width: 750px) {
+    .architecture-content {
+        grid-template-columns: 1fr;
+    }
+}
