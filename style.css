@@ -14,7 +14,9 @@ body {
     color: #242923;
 }
 
-h1, h2, .logo {
+h1,
+h2,
+.logo {
     font-family: "Playfair Display", serif;
 }
 
@@ -64,7 +66,7 @@ h1, h2, .logo {
 
     background:
         linear-gradient(rgba(12, 28, 23, 0.5),
-                        rgba(12, 28, 23, 0.6)),
+            rgba(12, 28, 23, 0.6)),
         url("images/hero2.jpg") center / cover;
 }
 
@@ -142,6 +144,7 @@ h1, h2, .logo {
         animation: none;
     }
 }
+
 /* Destination cards */
 
 .destinations {
@@ -229,12 +232,14 @@ h1, h2, .logo {
         transition: none;
     }
 }
+
 .morocco-hero {
     background:
         linear-gradient(rgba(12, 28, 23, 0.4),
-                        rgba(12, 28, 23, 0.6)),
+            rgba(12, 28, 23, 0.6)),
         url("images/morocco.jpg") center / cover;
 }
+
 /* Historical Era Cards */
 
 .era-grid {
@@ -250,12 +255,12 @@ h1, h2, .logo {
     border-radius: 15px;
     overflow: hidden;
     transition: transform 0.4s ease,
-                box-shadow 0.4s ease;
+        box-shadow 0.4s ease;
 }
 
 .era-card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
 }
 
 .era-card img {
@@ -290,19 +295,22 @@ h1, h2, .logo {
         grid-template-columns: 1fr;
     }
 }
+
 /* Medieval Morocco page */
 
 .medieval-hero {
     background:
         linear-gradient(rgba(12, 28, 23, 0.4),
-                        rgba(12, 28, 23, 0.6)),
+            rgba(12, 28, 23, 0.6)),
         url("images/medieval-morocco.jpg") center / cover;
 }
+
 .era-card {
     display: block;
     text-decoration: none;
     color: #F5EEDF;
 }
+
 /* Cultural Discovery Section */
 
 .discover-section {
@@ -359,12 +367,13 @@ h1, h2, .logo {
         grid-template-columns: 1fr;
     }
 }
+
 /* Architecture Hero */
 
 .architecture-hero {
     background:
         linear-gradient(rgba(12, 28, 23, 0.4),
-                        rgba(12, 28, 23, 0.6)),
+            rgba(12, 28, 23, 0.6)),
         url("images/medieval-morocco.jpg") center / cover;
 }
 
@@ -441,7 +450,7 @@ h1, h2, .logo {
     text-align: center;
 }
 
-.return-section > p:not(.eyebrow) {
+.return-section>p:not(.eyebrow) {
     margin: 15px 0 28px;
     color: #484D46;
 }
@@ -464,19 +473,22 @@ h1, h2, .logo {
     }
 
 }
+
 /* Art and Crafts page */
 
 .crafts-hero {
     background:
         linear-gradient(rgba(12, 28, 23, 0.4),
-                        rgba(12, 28, 23, 0.6)),
+            rgba(12, 28, 23, 0.6)),
         url("images/medieval-morocco.jpg") center / cover;
 }
+
 .culture-card {
     display: block;
     text-decoration: none;
     color: #F5EEDF;
 }
+
 /* Art and Crafts Gallery */
 
 .craft-gallery {
@@ -537,6 +549,7 @@ h1, h2, .logo {
         grid-template-columns: 1fr;
     }
 }
+
 /* ==================================
    CLOTHING & TRADITIONS PAGE
 ================================== */
@@ -547,7 +560,7 @@ h1, h2, .logo {
 .clothing-hero {
     background:
         linear-gradient(rgba(12, 28, 23, 0.4),
-                        rgba(12, 28, 23, 0.6)),
+            rgba(12, 28, 23, 0.6)),
         url("images/medieval-morocco.jpg") center / cover;
 }
 
@@ -586,7 +599,7 @@ h1, h2, .logo {
     overflow: hidden;
     text-align: left;
     transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+        box-shadow 0.3s ease;
 }
 
 .clothing-card:hover {
@@ -653,7 +666,7 @@ h1, h2, .logo {
 .food-hero {
     background:
         linear-gradient(rgba(12, 28, 23, 0.4),
-                        rgba(12, 28, 23, 0.6)),
+            rgba(12, 28, 23, 0.6)),
         url("images/medieval-morocco.jpg") center / cover;
 }
 
@@ -692,7 +705,7 @@ h1, h2, .logo {
     overflow: hidden;
     text-align: left;
     transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+        box-shadow 0.3s ease;
 }
 
 .food-card:hover {
@@ -748,6 +761,7 @@ h1, h2, .logo {
     }
 
 }
+
 /* ==================================
    MEMORA FOOTER
 ================================== */
@@ -907,7 +921,7 @@ h1, h2, .logo {
     overflow: hidden;
     text-align: left;
     transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+        box-shadow 0.3s ease;
 }
 
 .treasure-card:hover {
@@ -962,6 +976,7 @@ h1, h2, .logo {
     }
 
 }
+
 /* ==================================
    STORIES WOVEN THROUGH TIME
 ================================== */
@@ -1056,7 +1071,7 @@ h1, h2, .logo {
     border-radius: 12px;
     overflow: hidden;
     transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+        box-shadow 0.3s ease;
 }
 
 .story-card:hover {
@@ -1118,6 +1133,7 @@ h1, h2, .logo {
     }
 
 }
+
 /* ==================================
    BEYOND WORDS, BEYOND BORDERS
 ================================== */
@@ -1205,6 +1221,7 @@ h1, h2, .logo {
     }
 
 }
+
 /* ==================================
    HOMEPAGE FOOTER
 ================================== */
@@ -1332,7 +1349,7 @@ h1, h2, .logo {
 .india-hero {
     background:
         linear-gradient(rgba(20, 35, 27, 0.45),
-                        rgba(20, 35, 27, 0.55)),
+            rgba(20, 35, 27, 0.55)),
         url("images/india.jpg");
 
     background-size: cover;
@@ -1344,7 +1361,7 @@ h1, h2, .logo {
 .medieval-india-hero {
     background:
         linear-gradient(rgba(20, 35, 27, 0.45),
-                        rgba(20, 35, 27, 0.60)),
+            rgba(20, 35, 27, 0.60)),
         url("images/medieval-india.jpg");
 
     background-size: cover;
@@ -1356,7 +1373,7 @@ h1, h2, .logo {
 .india-architecture-hero {
     background:
         linear-gradient(rgba(20, 35, 27, 0.45),
-                        rgba(20, 35, 27, 0.60)),
+            rgba(20, 35, 27, 0.60)),
         url("images/medieval-india.jpg");
 
     background-size: cover;
@@ -1368,7 +1385,7 @@ h1, h2, .logo {
 .india-crafts-hero {
     background:
         linear-gradient(rgba(20, 35, 27, 0.45),
-                        rgba(20, 35, 27, 0.60)),
+            rgba(20, 35, 27, 0.60)),
         url("images/indian-miniature.jpg");
 
     background-size: cover;
@@ -1380,18 +1397,19 @@ h1, h2, .logo {
 .india-clothing-hero {
     background:
         linear-gradient(rgba(20, 35, 27, 0.45),
-                        rgba(20, 35, 27, 0.60)),
+            rgba(20, 35, 27, 0.60)),
         url("images/indian-garments.jpg");
 
     background-size: cover;
     background-position: center;
 }
+
 /* MEDIEVAL INDIA FOOD */
 
 .india-food-hero {
     background:
         linear-gradient(rgba(20, 35, 27, 0.45),
-                        rgba(20, 35, 27, 0.60)),
+            rgba(20, 35, 27, 0.60)),
         url("images/indian-food.jpg");
 
     background-size: cover;
@@ -1402,54 +1420,50 @@ h1, h2, .logo {
 
 .ancient-india-hero {
     background:
-        linear-gradient(
-            rgba(20, 35, 27, 0.45),
-            rgba(20, 35, 27, 0.60)
-        ),
+        linear-gradient(rgba(20, 35, 27, 0.45),
+            rgba(20, 35, 27, 0.60)),
         url("images/ancient-india.jpg");
 
     background-size: cover;
     background-position: center;
 }
+
 /* ANCIENT INDIA ARCHITECTURE */
 
 .ancient-india-architecture-hero {
     background:
-        linear-gradient(
-            rgba(20, 35, 27, 0.45),
-            rgba(20, 35, 27, 0.60)
-        ),
+        linear-gradient(rgba(20, 35, 27, 0.45),
+            rgba(20, 35, 27, 0.60)),
         url("images/ancient-india.jpg");
 
     background-size: cover;
     background-position: center;
 }
+
 /* ANCIENT INDIA ART & CRAFTS */
 
 .ancient-india-crafts-hero {
     background:
-        linear-gradient(
-            rgba(20, 35, 27, 0.45),
-            rgba(20, 35, 27, 0.60)
-        ),
+        linear-gradient(rgba(20, 35, 27, 0.45),
+            rgba(20, 35, 27, 0.60)),
         url("images/ancient-indian-sculpture.jpg");
 
     background-size: cover;
     background-position: center;
 }
+
 /* ANCIENT INDIA - CLOTHING HERO */
 
 .ancient-india-clothing-hero {
     background:
-        linear-gradient(
-            rgba(20, 35, 27, 0.45),
-            rgba(20, 35, 27, 0.60)
-        ),
+        linear-gradient(rgba(20, 35, 27, 0.45),
+            rgba(20, 35, 27, 0.60)),
         url("images/ancient-indian-clothing.jpg");
 
     background-size: cover;
     background-position: center;
 }
+
 /* ==================================
    DISCOVERY TOPIC CARDS
 ================================== */
@@ -1493,6 +1507,7 @@ h1, h2, .logo {
         grid-template-columns: 1fr;
     }
 }
+
 /* Ancient India Food Hero */
 
 .ancient-india-food-hero {
@@ -1501,14 +1516,13 @@ h1, h2, .logo {
     background-position: center;
     background-repeat: no-repeat;
 }
+
 /* MODERN INDIA HERO */
 
 .modern-india-hero {
     background:
-        linear-gradient(
-            rgba(20, 35, 27, 0.45),
-            rgba(20, 35, 27, 0.60)
-        ),
+        linear-gradient(rgba(20, 35, 27, 0.45),
+            rgba(20, 35, 27, 0.60)),
         url("images/modern-india.jpg");
 
     background-size: cover;
@@ -1542,140 +1556,172 @@ h1, h2, .logo {
 
 /* Early Modern Morocco hero backgrounds */
 .early-modern-morocco-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/early-morocco-hero.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/early-morocco-hero.jpg") center / cover no-repeat;
 }
 
 .early-modern-morocco-architecture-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/early-morocco-el-badi-palace.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/early-morocco-el-badi-palace.jpg") center / cover no-repeat;
 }
 
 .early-modern-morocco-art-crafts-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/early-morocco-zellige.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/early-morocco-zellige.jpg") center / cover no-repeat;
 }
 
 .early-modern-morocco-clothing-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/early-morocco-court-attire.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/early-morocco-court-attire.jpg") center / cover no-repeat;
 }
 
 .early-modern-morocco-food-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/early-morocco-couscous.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/early-morocco-couscous.jpg") center / cover no-repeat;
 }
+
 /* Early Modern Morocco hero backgrounds */
 .modern-morocco-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-morocco-hero.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-morocco-hero.jpg") center / cover no-repeat;
 }
 
 .modern-morocco-architecture-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-morocco-hassan-ii-mosque.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-morocco-hassan-ii-mosque.jpg") center / cover no-repeat;
 }
 
 .modern-morocco-art-crafts-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-morocco-zellige.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-morocco-zellige.jpg") center / cover no-repeat;
 }
 
 .modern-morocco-clothing-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-morocco-caftan.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-morocco-caftan.jpg") center / cover no-repeat;
 }
 
 .modern-morocco-food-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-morocco-couscous.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-morocco-couscous.jpg") center / cover no-repeat;
 }
+
 /* ===== EGYPT HEROES ===== */
 .ancient-egypt-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/ancient-egypt.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/ancient-egypt.jpg") center / cover no-repeat;
 }
+
 .ancient-egypt-architecture-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/ancient-egypt-architecture.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/ancient-egypt-architecture.jpg") center / cover no-repeat;
 }
+
 .ancient-egypt-art-crafts-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/ancient-egypt-art-crafts.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/ancient-egypt-art-crafts.jpg") center / cover no-repeat;
 }
+
 .ancient-egypt-clothing-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/ancient-egypt-clothing.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/ancient-egypt-clothing.jpg") center / cover no-repeat;
 }
+
 .ancient-egypt-food-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/ancient-egypt-food.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/ancient-egypt-food.jpg") center / cover no-repeat;
 }
+
 .medieval-egypt-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/medieval-egypt.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/medieval-egypt.jpg") center / cover no-repeat;
 }
+
 .medieval-egypt-architecture-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/medieval-egypt-architecture.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/medieval-egypt-architecture.jpg") center / cover no-repeat;
 }
+
 .medieval-egypt-art-crafts-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/medieval-egypt-art-crafts.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/medieval-egypt-art-crafts.jpg") center / cover no-repeat;
 }
+
 .medieval-egypt-clothing-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/medieval-egypt-clothing.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/medieval-egypt-clothing.jpg") center / cover no-repeat;
 }
+
 .medieval-egypt-food-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/medieval-egypt-food.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/medieval-egypt-food.jpg") center / cover no-repeat;
 }
+
 .modern-egypt-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-egypt.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-egypt.jpg") center / cover no-repeat;
 }
+
 .modern-egypt-architecture-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-egypt-architecture.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-egypt-architecture.jpg") center / cover no-repeat;
 }
+
 .modern-egypt-art-crafts-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-egypt-art-crafts.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-egypt-art-crafts.jpg") center / cover no-repeat;
 }
+
 .modern-egypt-clothing-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-egypt-clothing.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-egypt-clothing.jpg") center / cover no-repeat;
 }
+
 .modern-egypt-food-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-egypt-food.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-egypt-food.jpg") center / cover no-repeat;
 }
+
 .egypt-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/egypt.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/egypt.jpg") center / cover no-repeat;
 }
 
 /* ===== JAPAN HEROES ===== */
 .japan-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/japan.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/japan.jpg") center / cover no-repeat;
 }
+
 .ancient-japan-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/ancient-japan.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/ancient-japan.jpg") center / cover no-repeat;
 }
+
 .ancient-japan-architecture-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/ancient-japan-architecture.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/ancient-japan-architecture.jpg") center / cover no-repeat;
 }
+
 .ancient-japan-art-crafts-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/ancient-japan-art-crafts.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/ancient-japan-art-crafts.jpg") center / cover no-repeat;
 }
+
 .ancient-japan-clothing-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/ancient-japan-clothing.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/ancient-japan-clothing.jpg") center / cover no-repeat;
 }
+
 .ancient-japan-food-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/ancient-japan-food.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/ancient-japan-food.jpg") center / cover no-repeat;
 }
+
 .edo-japan-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/edo-japan.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/edo-japan.jpg") center / cover no-repeat;
 }
+
 .edo-japan-architecture-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/edo-japan-architecture.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/edo-japan-architecture.jpg") center / cover no-repeat;
 }
+
 .edo-japan-art-crafts-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/edo-japan-art-crafts.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/edo-japan-art-crafts.jpg") center / cover no-repeat;
 }
+
 .edo-japan-clothing-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/edo-japan-clothing.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/edo-japan-clothing.jpg") center / cover no-repeat;
 }
+
 .edo-japan-food-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/edo-japan-food.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/edo-japan-food.jpg") center / cover no-repeat;
 }
+
 .modern-japan-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-japan.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-japan.jpg") center / cover no-repeat;
 }
+
 .modern-japan-architecture-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-japan-architecture.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-japan-architecture.jpg") center / cover no-repeat;
 }
+
 .modern-japan-art-crafts-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-japan-art-crafts.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-japan-art-crafts.jpg") center / cover no-repeat;
 }
+
 .modern-japan-clothing-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-japan-clothing.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-japan-clothing.jpg") center / cover no-repeat;
 }
+
 .modern-japan-food-hero {
-    background: linear-gradient(rgba(20,35,27,.45), rgba(20,35,27,.60)), url("images/modern-japan-food.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(20, 35, 27, .45), rgba(20, 35, 27, .60)), url("images/modern-japan-food.jpg") center / cover no-repeat;
 }
